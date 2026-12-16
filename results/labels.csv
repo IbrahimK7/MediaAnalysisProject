@@ -1,0 +1,31 @@
+image,best_match,labels,accommodation,animals,beach,building_hist,building_modern,desert,entertainment,gastronomy,landscape,monument,mountains,museum,plantsflowers,road_traffic,shops_markets,sport,trees,water
+caption (1).jpg,road_traffic,"road_traffic, mountains",0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0
+caption (10).jpg,mountains,mountains,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+caption (11).jpg,mountains,mountains,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+caption (12).jpg,mountains,"mountains, landscape",0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0
+caption (13).jpg,mountains,"mountains, landscape",0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0
+caption (14).jpg,landscape,"landscape, mountains",0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0
+caption (15).jpg,building_hist,"building_hist, shops_markets",0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+caption (16).jpg,monument,"monument, building_hist, museum",0,0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0
+caption (17).jpg,shops_markets,shops_markets,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+caption (18).jpg,landscape,"landscape, plantsflowers, mountains",0,0,0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0
+caption (19).jpg,mountains,mountains,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+caption (2).jpg,mountains,mountains,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+caption (20).jpg,mountains,"mountains, landscape",0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0
+caption (21).jpg,building_modern,"building_modern, landscape",0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0
+caption (22).jpg,mountains,"mountains, landscape",0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0
+caption (23).jpg,mountains,mountains,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+caption (24).jpg,road_traffic,"road_traffic, shops_markets",0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0
+caption (25).jpg,water,"water, landscape",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+caption (26).jpg,mountains,mountains,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+caption (27).jpg,mountains,"mountains, landscape",0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0
+caption (28).jpg,plantsflowers,"plantsflowers, landscape",0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+caption (29).jpg,mountains,"mountains, landscape",0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0
+caption (3).jpg,road_traffic,road_traffic,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+caption (4).jpg,road_traffic,road_traffic,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+caption (5).jpg,mountains,mountains,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+caption (6).jpg,mountains,mountains,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+caption (7).jpg,mountains,"mountains, landscape",0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0
+caption (8).jpg,mountains,"mountains, landscape, road_traffic",0,0,0,0,0,0,0,0,1,0,1,0,0,1,0,0,0,0
+caption (9).jpg,landscape,"landscape, mountains, trees",0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,1,0
+caption.jpg,landscape,"landscape, mountains",0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0
